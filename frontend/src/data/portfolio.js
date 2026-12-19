@@ -395,4 +395,4 @@ export const EDUCATION = [
   },
 ];
 
-export const CERTS = ["CompTIA Security+ Certified (SY0-701)"];
+export const CERTS = ["CompTIA Security+ (SY0-701), expired Dec 2026"];
