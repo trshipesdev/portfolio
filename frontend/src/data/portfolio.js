@@ -1,11 +1,11 @@
 // Portfolio content for Tara Shipes
 export const PROFILE = {
   name: "Tara Shipes",
-  title: "Software Engineer — Backend, APIs & Integrations",
+  title: "Full Stack Software Engineer | Applied AI",
   tagline:
     "I ship production code across the stack, and I'm the engineer you can put in front of a customer. Plus, I've been told I'm really cool to work with. Pinky promise. :)",
   professionalSummary:
-    "Software engineer who has been building for clients since 2015 and working on production Python and Django systems since 2022. At UtilityAPI I was promoted twice, built OAuth 2.0 flows, pricing logic, and data integrations, and retired 19 utility integrations in production with zero unintended customer disruption. I write and fix the code myself, and I'm comfortable being the engineer in the room with the customer, whether that's a Fortune 500 utility or a local business. Lately I've been shipping products built on the Claude API.",
+    "Full stack software engineer in production Python and Django since 2022, now shipping LLM features into real products and completing a dual M.S. Data Science / M.B.A. in AI Business Strategy (4.0 GPA). I write and fix the code myself, and I'm good in front of customers.",
   greetingCardHref:
     "https://www.groupgreeting.com/card/b21844a21543af6/delivered",
   location: "Open to remote positions",
@@ -363,7 +363,6 @@ export const EXPERIENCE = [
     highlights: [
       "Built OAuth 2.0 authentication flows for API v3 in Django REST Framework.",
       "Built Duration-Based Pricing end to end, test-first: backend, migrations, backfills, and frontend across 24 edge cases.",
-      "Found and fixed a leap-year bug in production pricing code that had been causing 200+ customer complaints a month.",
       "Retired 19 utility integrations (about 1.3M meters and 57,112 customer authorizations) with scripted, batched migrations and backfills, monitored in CloudWatch, Athena, and Sentry. Zero unintended customer disruption.",
       "Rebuilt a legacy Green Button OAuth integration alongside the founder and took the fix to production.",
       "Debugged production issues daily across REST APIs, scrapers, parsers, and auth flows, fixing most without escalation.",
